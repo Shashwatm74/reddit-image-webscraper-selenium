@@ -1,0 +1,73 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+build/
+dist/
+eggs/
+parts/
+bin/
+var/
+*.egg-info/
+*.egg
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+.pytest_cache/
+htmlcov/
+coverage.xml
+
+# Virtual environments
+venv/
+env/
+.venv/
+ENV/
+env.bak/
+
+# PyCharm
+.idea/
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+ehthumbs.db
+
+# Logs
+*.log
+
+# Local settings / environment files
+.env
+.env.*
+secrets*.json
+
+# Selenium/geckodriver logs
+geckodriver.log
+selenium-server-*.log
+
+# Downloaded images / output
+downloads/
+
+# SQLite DBs
+*.sqlite3
+*.db
+
+# Misc
+*.swp
